@@ -1,5 +1,5 @@
 {
- "updated": "12/21 06:44",
+ "updated": "12/21 06:49",
  "money": "0 筆 / $0",
  "web": "https://raw.githack.com/longlin1120/alan-hq-cards/main/index.html",
  "sections": [
@@ -15,9 +15,9 @@
    "t": "GPT-A",
    "c": "",
    "d": [
+    "已鎖死 只做實測",
     "Dreamstime 實測中",
-    "Adobe 待查",
-    "EP06 終審待送"
+    "Gumroad 歸Alan手機"
    ],
    "s": "g"
   },
@@ -87,11 +87,11 @@
   },
   {
    "t": "圖片總管",
-   "c": "1,846點",
+   "c": "1,882點",
    "d": [
     "庫存860｜上架30",
     "過0｜成0",
-    "4總管不登網站 8站交GPT-A"
+    "8站交GPT-A實測"
    ],
    "s": "r"
   },
@@ -110,8 +110,8 @@
    "c": "61點",
    "d": [
     "TmplMart v2 上線",
-    "Gumroad 已上2款",
-    "防呆腳本已上Drive"
+    "R系列排產中",
+    "改upload_named.sh"
    ],
    "s": "y"
   },

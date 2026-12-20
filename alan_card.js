@@ -1,6 +1,6 @@
 // Alan 集團小卡｜一張大卡全部顯示，不分頁，點右上「同步」立即更新
 const FEED = "https://raw.githubusercontent.com/longlin1120/alan-hq-cards/main/feed.json?v=" + Date.now();
-const WEB = "https://raw.githack.com/longlin1120/alan-hq-cards/main/index.html";
+const WEB = "https://raw.githack.com/longlin1120/alan-hq-cards/main/index.html?v=" + Date.now();
 const fm = FileManager.local();
 const cp = fm.joinPath(fm.documentsDirectory(), "alan_card_cache_v4.json");
 let f = null;
