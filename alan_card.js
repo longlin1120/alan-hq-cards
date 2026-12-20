@@ -17,7 +17,7 @@ const upd = f && f.updated ? String(f.updated).replace(/^\d+\/\d+\s*/, "") : "--
 if (!f || !f.sections) {
   const e = w.addText("暫時抓不到資料，點一下立即同步"); e.textColor = Color.white(); e.font = Font.systemFont(12);
 } else {
-  const lim = fam === "small" ? 5 : fam === "medium" ? 7 : f.sections.length;
+  const lim = fam === "small" ? 4 : fam === "medium" ? 7 : f.sections.length;
   const wid = t => t.split("").reduce((a, ch) => a + (ch.charCodeAt(0) > 255 ? 2 : 1), 0);
   const CW = fam === "small" ? 14 : fam === "medium" ? 28 : 20;
   const pack = (items, mx, thr) => { const rows = []; let cur = [], wsum = 0;
@@ -42,7 +42,8 @@ if (!f || !f.sections) {
     const lw = wid(" " + name + " " + cval);
     const LWt = Math.max(15, Math.min(CW, lw + 1));
     const thr = Math.max(10, Math.floor((fam === "small" ? 140 : fam === "medium" ? 300 : 300) / 5.425) - LWt - 1);
-    const rows = pack(items0.filter(x => x), (s.one || fam === "small") ? 1 : 3, thr);
+    const rows = pack(items0.filter(x => x), s.one ? 1 : 3, thr);
+    if (fam === "small") rows.length = 1;
     const nRows = Math.max(1, rows.length);
     const padN = Math.max(1, LWt - lw);
     const padTxt = "　".repeat(Math.floor(padN / 2)) + " ";
