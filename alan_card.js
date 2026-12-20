@@ -42,7 +42,7 @@ if (!f || !f.sections) {
     const lw = wid(" " + name + " " + cval);
     const LWt = Math.max(15, Math.min(CW, lw + 1));
     const thr = Math.max(10, Math.floor((fam === "small" ? 140 : fam === "medium" ? 300 : 300) / 5.425) - LWt - 1);
-    const rows = pack(items0.filter(x => x), s.one ? 1 : 3, thr);
+    const rows = pack(items0.filter(x => x), (s.one || fam === "small") ? 1 : 3, thr);
     const nRows = Math.max(1, rows.length);
     const padN = Math.max(1, LWt - lw);
     const padTxt = "　".repeat(Math.floor(padN / 2)) + " ";
