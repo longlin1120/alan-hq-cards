@@ -22,11 +22,9 @@ if (!f || !f.sections) {
     const r = w.addStack(); r.layoutHorizontally();
     const dot = r.addText("●"); dot.font = Font.systemFont(11);
     dot.textColor = new Color(s.s === "r" ? "#ef4444" : (s.s === "y" ? "#f59e0b" : "#22c55e"));
-    const n = r.addText(" " + s.t); n.font = Font.boldSystemFont(10.5); n.textColor = new Color(ACC[i % ACC.length]); n.lineLimit = 1;
-    const c = r.addText(" " + (s.c || "")); c.font = Font.boldSystemFont(9); c.textColor = new Color("#facc15"); c.lineLimit = 1;
-    w.addSpacer(0.5);
-    const d = w.addText("　" + (s.d || []).join("｜"));
-    d.font = Font.systemFont(9.5); d.textColor = new Color("#e2e8f0"); d.lineLimit = 2; d.minimumScaleFactor = 0.7;
+    const n = r.addText(" " + s.t); n.font = Font.boldSystemFont(9.5); n.textColor = new Color(ACC[i % ACC.length]); n.lineLimit = 1;
+    const c = r.addText(" " + (s.c || "")); c.font = Font.boldSystemFont(8.5); c.textColor = new Color("#facc15"); c.lineLimit = 1;
+    const d = r.addText("  " + (s.d || []).join("｜")); d.font = Font.systemFont(8.5); d.textColor = new Color("#e2e8f0"); d.lineLimit = 1; d.minimumScaleFactor = 0.6;
     w.addSpacer(1);
   });
   w.addSpacer();
