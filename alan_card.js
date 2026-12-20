@@ -26,7 +26,9 @@ if (!f || !f.sections) {
   const lim = fam === "small" ? 5 : f.sections.length;
   f.sections.slice(0, lim).forEach((s, i) => {
     const r = w.addStack(); r.layoutHorizontally();
-    const n = r.addText(s.t); n.font = Font.boldSystemFont(10); n.textColor = new Color(ACC[i % ACC.length]); n.lineLimit = 1;
+    const dot = r.addText("●"); dot.font = Font.systemFont(11);
+    dot.textColor = new Color(s.s === "r" ? "#ef4444" : (s.s === "y" ? "#f59e0b" : "#22c55e"));
+    const n = r.addText(" " + s.t); n.font = Font.boldSystemFont(10); n.textColor = new Color(ACC[i % ACC.length]); n.lineLimit = 1;
     const c = r.addText(" " + (s.c || "")); c.font = Font.systemFont(8.5); c.textColor = new Color("#94a3b8"); c.lineLimit = 1;
     r.addSpacer();
     w.addSpacer(0.5);
@@ -35,7 +37,7 @@ if (!f || !f.sections) {
     w.addSpacer(1);
   });
   w.addSpacer();
-  const a = w.addText("更新 " + f.updated + "｜點開看全部");
+  const a = w.addText("紅＝卡點　橙＝今天要處理　綠＝正常｜更新 " + f.updated);
   a.font = Font.systemFont(8.5); a.textColor = new Color("#94a3b8");
   w.refreshAfterDate = new Date(Date.now() + 5 * 60 * 1000);
 }
