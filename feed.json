@@ -1,10 +1,10 @@
 {
- "updated": "12/21 05:25",
+ "updated": "12/21 05:29",
  "money": "0 筆 / $0",
  "web": "https://raw.githack.com/longlin1120/alan-hq-cards/main/index.html",
  "sections": [
   {
-   "t": "總部 M",
+   "t": "總部",
    "c": "554點",
    "d": [
     "帳密回收＋登入實測＋小卡",
@@ -36,13 +36,6 @@
    ]
   },
   {
-   "t": "盯M助手",
-   "c": "—",
-   "d": [
-    "每半小時查核進度回報"
-   ]
-  },
-  {
    "t": "影片｜AI漫劇",
    "c": "—",
    "d": [
@@ -66,40 +59,39 @@
    ]
   },
   {
-   "t": "影片新5",
+   "t": "影片總管",
    "c": "66點",
    "d": [
     "省點模式；只剪片、包裝、爆款"
    ]
   },
   {
-   "t": "圖片新6",
+   "t": "圖片總管",
    "c": "1,813點",
    "d": [
-    "庫存 830 張（已下令停產）",
-    "Dreamstime 已送審 130 張",
-    "710 張慢慢上架送審",
-    "Freepik/LinkedIn/Ko-fi/Canva/Society6 重測中"
+    "庫存 830 張（已停產新圖）",
+    "Dreamstime 已送審 130 張，慢慢上架",
+    "Freepik、LinkedIn、Ko-fi、Canva 重測中"
    ]
   },
   {
-   "t": "跨境新1",
+   "t": "跨境總管",
    "c": "603點",
    "d": [
     "ShopShot 網站上線",
-    "Threads 可發帖，7 天排程",
-    "Etsy 13 款已核准待上架",
-    "Fiverr Gig 改版包就緒"
+    "Threads 7 天排程可發",
+    "Etsy 13 款待上架",
+    "Fiverr 改版包就緒"
    ]
   },
   {
-   "t": "數位新2",
+   "t": "數位總管",
    "c": "39點",
    "d": [
     "TmplMart v2 上線（N01–N03 $5.90）",
     "Gumroad 11 款頁面可開",
-    "Etsy TmplMartVN 13 款草稿",
-    "Pinterest 51 pin；K1/K2 完成、K3 進行中"
+    "Etsy 13 款草稿",
+    "K3 進行中"
    ]
   },
   {
