@@ -64,6 +64,11 @@
     scrollbar-width: none;
   }
   .pills::-webkit-scrollbar { display: none; }
+  .fl-chain { display:flex; flex-direction:column; gap:4px; margin:8px 0 12px; }
+  .fl-step { border-left:5px solid #94a3b8; background:#f8fafc; border-radius:8px; padding:8px 10px; }
+  .fl-good { border-left-color:#16a34a; } .fl-warn { border-left-color:#d97706; } .fl-bad { border-left-color:#dc2626; } .fl-info { border-left-color:#2563eb; }
+  .fl-u { font-weight:800; font-size:14px; } .fl-w { font-size:13px; color:#334155; }
+  .fl-step:not(:last-child)::after { content:''; }
   .pill {
     flex: 0 0 auto;
     text-decoration: none;
@@ -293,9 +298,9 @@
   <header class="topbar">
     <div class="top-row">
       <div class="brand">Alan 全集團小卡中樞</div>
-      <div class="stamp">更新：2026-12-21 04:24 VN</div>
+      <div class="stamp">更新：2026-12-21 04:28 VN</div>
     </div>
-    <nav class="pills"><a class="pill" href="#overview">全局總覽</a><a class="pill" href="#timeline">本30分／下30分</a><a class="pill" href="#unit-hq">總部 M</a><a class="pill" href="#unit-gpta">GPT-A</a><a class="pill" href="#unit-gptb">GPT-B</a><a class="pill" href="#unit-xiaolong">小龍＆盯M</a><a class="pill" href="#unit-image">圖片線</a><a class="pill" href="#unit-digital">數位線</a><a class="pill" href="#unit-crossborder">跨境線</a><a class="pill" href="#unit-video">影片＆各組</a><a class="pill" href="#queue">待辦佇列(23)</a></nav>
+    <nav class="pills"><a class="pill" href="#overview">全局總覽</a><a class="pill" href="#flow">全線串連</a><a class="pill" href="#timeline">本30分／下30分</a><a class="pill" href="#unit-hq">總部 M</a><a class="pill" href="#unit-gpta">GPT-A</a><a class="pill" href="#unit-gptb">GPT-B</a><a class="pill" href="#unit-xiaolong">小龍＆盯M</a><a class="pill" href="#unit-image">圖片線</a><a class="pill" href="#unit-digital">數位線</a><a class="pill" href="#unit-crossborder">跨境線</a><a class="pill" href="#unit-video">影片＆各組</a><a class="pill" href="#queue">待辦佇列(22)</a></nav>
   </header>
 
   <main class="wrap">
@@ -329,6 +334,12 @@
           <div class="alert-title">既有待辦（非緊急）：Etsy 驗證碼重登、3 站手機鏡頭實名</div>
           <div class="alert-detail">Payhip 卡 hCaptcha：依 Alan 04:16 不繞過人機驗證，已暫停（不算黑名單），等平台改版再試；不收你任何動作。</div>
         </div>
+    </section>
+    
+    <section class="card" id="flow">
+      <h2 class="sec-title">全線工作串連圖 <span class="sec-sub">每 30 分鐘由總部刷新：誰在做、在等誰、下一步</span></h2>
+      <div class="fl-chain"><div class="fl-step fl-neutral"><div class="fl-u">Alan</div><div class="fl-w">只看小卡，4 件事才找 Alan（簡訊碼／人臉／付款／影片發布）</div></div><div class="fl-step fl-info"><div class="fl-u">總部 M（新2）</div><div class="fl-w">拍板、派工、驗收；結果只送收件匣，一筆一筆串起來</div></div><div class="fl-step fl-good"><div class="fl-u">GPT-A 一次一件 → 小龍助手</div><div class="fl-w">上架、登入實測、量產；GPT-A 滿額才換小龍，再不回總部</div></div><div class="fl-step fl-good"><div class="fl-u">GPT-B 聽審 → 小龍</div><div class="fl-w">審核結果全文送小龍，不貼主窗</div></div><div class="fl-step fl-good"><div class="fl-u">四位總管新窗</div><div class="fl-w">圖片新6／影片新4／跨境新1／數位新2 24 小時連續產出，逾 3,000 點當輪換窗</div></div><div class="fl-step fl-good"><div class="fl-u">收件匣 → 總部彙整</div><div class="fl-w">分部只送收件匣 EMFMGytc…；只有成交、營收、封號、重大卡點才進主窗</div></div></div>
+      <div class="log-item"><div class="log-head"><span class="log-unit">總部 M 新2</span><span class="badge b-good">運作中</span></div><div class="log-body"><b>現在做：</b>修小卡、七項舊問題收尾、登入實測彙整<br><b>等誰：</b>小龍、圖片新6、跨境新1、GPT-A 實測回報<br><b>下一步：</b>04:30 進度回報＋點數 <a class="inline-link" href="https://docs.google.com/document/d/1x8j5WKiHzfqMP_nR1If1joSRkDYr9xiV/view" target="_blank" rel="noopener">進度回報 ↗</a></div></div><div class="log-item"><div class="log-head"><span class="log-unit">小龍＆盯M</span><span class="badge b-good">直連暢通</span></div><div class="log-body"><b>現在做：</b>轉交拍板、盯M 驗收<br><b>等誰：</b>AI漫劇開工回報、登入實測<br><b>下一步：</b>04:30 巡檢 <a class="inline-link" href="https://docs.google.com/document/d/15MSZMe2EWtdPxJUMosj-WyTk3f58axbN/edit" target="_blank" rel="noopener">歸屬總表 ↗</a></div></div><div class="log-item"><div class="log-head"><span class="log-unit">GPT-A</span><span class="badge b-good">執行中</span></div><div class="log-body"><b>現在做：</b>15 站登入實測（插隊件）<br><b>等誰：</b>總部下一個任務<br><b>下一步：</b>登入實測回報後接 Dreamstime 第 12 批</div></div><div class="log-item"><div class="log-head"><span class="log-unit">GPT-B</span><span class="badge b-neutral">待命中</span></div><div class="log-body"><b>現在做：</b>聽審檔案就位<br><b>等誰：</b>總部送聽審包<br><b>下一步：</b>有影片成品就聽審</div></div><div class="log-item"><div class="log-head"><span class="log-unit">AI漫劇</span><span class="badge b-good">已拍板開工</span></div><div class="log-body"><b>現在做：</b>《翻本》EP01 v03 接受，EP02 起接續<br><b>等誰：</b>—<br><b>下一步：</b>每 30 分鐘直接報進度</div></div><div class="log-item"><div class="log-head"><span class="log-unit">圖片-總管-新6</span><span class="badge b-good">運作中</span></div><div class="log-body"><b>現在做：</b>7 站登入實測、圖庫續產<br><b>等誰：</b>登入結果<br><b>下一步：</b>回報收件匣 <a class="inline-link" href="https://docs.google.com/document/d/1ceQ568mIj-oF6cdJvBx0Iu9CmKGKH9eM/edit" target="_blank" rel="noopener">圖片交接檔 ↗</a></div></div><div class="log-item"><div class="log-head"><span class="log-unit">影片-總管-新4</span><span class="badge b-warn">運作中</span></div><div class="log-body"><b>現在做：</b>第三／四部 40 集清中文、第七部純越文<br><b>等誰：</b>—<br><b>下一步：</b>04:30 交驗收</div></div><div class="log-item"><div class="log-head"><span class="log-unit">跨境-總管-新1</span><span class="badge b-good">運作中</span></div><div class="log-body"><b>現在做：</b>IG／Threads 登入實測、案例備料<br><b>等誰：</b>登入結果<br><b>下一步：</b>回報收件匣</div></div><div class="log-item"><div class="log-head"><span class="log-unit">數位-總管-新2</span><span class="badge b-good">運作中</span></div><div class="log-body"><b>現在做：</b>I／J 系列連續生產<br><b>等誰：</b>—<br><b>下一步：</b>交 H 系列同規格新件 <a class="inline-link" href="https://docs.google.com/document/d/1ZSNyLcQYjQiPJxSdF2q2BmMj_tEviHvewjUT8yQAnL4/edit" target="_blank" rel="noopener">數位交接檔 ↗</a></div></div>
     </section>
 
     <section class="card" id="timeline">
@@ -448,7 +459,7 @@
                 </div>
                 <div class="unit-meta">
                   <span class="badge b-good">運作中</span>
-                  <div class="credit-tag">省點標準模式（new2 剛接手）</div>
+                  <div class="credit-tag">總部-Alan特助-新2 Xsg6op8BULUvRP226hmteT（standard）</div>
                 </div>
               </div>
               <div class="where-box">
@@ -528,7 +539,7 @@
               </div>
               <div class="where-box">
                 <div class="box-lbl">目前處理到哪裡</div>
-                <div class="box-txt">03:17 修復觸發器指向後已恢復 3 秒雙向即時連通，本輪已連通 5 次無一漏訊；盯M助手每半點逐檔核驗 Google Drive 並直接幫你盯總部改進。</div>
+                <div class="box-txt">03:17 修復觸發器指向後已恢復 3 秒雙向即時連通，本輪已連通 5 次無一漏訊；盯M助手每半點逐檔核驗 Google Drive 並直接幫你盯總部改進。｜04:28 盯M巡檢通過七項中 5 項</div>
               </div>
               <div class="split-block">
                 <div class="sub-title">這 30 分鐘做了什麼</div>
@@ -544,16 +555,16 @@
               <div class="unit-top">
                 <div>
                   <h2 class="unit-name">事業一｜圖片總管</h2>
-                  <div class="unit-role">圖片-總管-新5｜商用圖庫量產＋Fiverr 接單優化</div>
+                  <div class="unit-role">圖片-總管-新6｜商用圖庫量產＋Fiverr 接單優化</div>
                 </div>
                 <div class="unit-meta">
-                  <span class="badge b-good">運作中（高耗點準備交棒新6）</span>
-                  <div class="credit-tag">10,967 點（manus-tasks.list_tasks 03:56 即時值；已開圖片-總管-新6 LJt7FhXsnquZyyg893s8Ri 接棒中）（已開新窗交接中（04:00 完成封存舊窗不刪））</div>
+                  <span class="badge b-good">運作中（圖片-總管-新6 主控）</span>
+                  <div class="credit-tag">圖片-總管-新6 LJt7FhXsnquZyyg893s8Ri（standard；點數待總管回報，逾 3,000 即換窗）</div>
                 </div>
               </div>
               <div class="where-box">
                 <div class="box-lbl">目前處理到哪裡</div>
-                <div class="box-txt">連續流水線火力全開至第 51 批（累計 510/510 張公開 Drive HTTP 200＋MD5 一致）；Dreamstime 已由 GPT-A 送審 80/80 張；Fiverr 4 個商品在線且 02:30 完成全面優化（曝光 Gig1=140、Gig2=125，點擊 0，未讀 0）。</div>
+                <div class="box-txt">圖庫第 67 批 670 張備料；Fiverr @alanlin11 7 站登入實測中</div>
               </div>
               <div class="split-block">
                 <div class="sub-title">這 30 分鐘做了什麼</div>
@@ -569,16 +580,16 @@
               <div class="unit-top">
                 <div>
                   <h2 class="unit-name">事業二｜數位模板總管</h2>
-                  <div class="unit-role">數位-總管-新1｜高客單 Excel／商業模板量產＋Gumroad 開賣</div>
+                  <div class="unit-role">數位-總管-新2｜高客單 Excel／商業模板量產＋Gumroad 開賣</div>
                 </div>
                 <div class="unit-meta">
-                  <span class="badge b-good">運作中（正跑 I／J 系列）</span>
-                  <div class="credit-tag">4,242 點（manus-tasks.list_tasks 03:56 即時值；已開數位-總管-新2 接棒中）</div>
+                  <span class="badge b-good">運作中（數位-總管-新2 主控）</span>
+                  <div class="credit-tag">數位-總管-新2 fUFGFh9BVPbMHqcQZXu5kP（standard；點數待回報，逾 3,000 即換窗）</div>
                 </div>
               </div>
               <div class="where-box">
                 <div class="box-lbl">目前處理到哪裡</div>
-                <div class="box-txt">Gumroad 公開商店已有 9 款商品在售（本輪新增 Q1、Q2 各 US$5.90）；高客單備料已完工 Q1–Q4、W1–W3、C1–C3、D、E、F、G、H 全系列（全部 LibreOffice 0 錯誤＋雙重驗算 PASS），現正衝刺 I 與 J 系列；總部剛將 Drive 上 30 個未命名檔全部改回正式檔名。</div>
+                <div class="box-txt">I／J 系列連續生產</div>
               </div>
               <div class="split-block">
                 <div class="sub-title">這 30 分鐘做了什麼</div>
@@ -597,13 +608,13 @@
                   <div class="unit-role">跨境-總管-新｜ShopShotVN 案例圖・Lookbook・歐美品牌開發信</div>
                 </div>
                 <div class="unit-meta">
-                  <span class="badge b-good">運作中（檔 H／I／J 剛派工）</span>
-                  <div class="credit-tag">4,817 點（manus-tasks.list_tasks 03:56 即時值；已開跨境-總管-新1 AoPF2amakttu5q9z57XVdm 接棒中）</div>
+                  <span class="badge b-good">運作中（跨境-總管-新1 主控）</span>
+                  <div class="credit-tag">跨境-總管-新1 AoPF2amakttu5q9z57XVdm（standard；點數待回報，逾 3,000 即換窗）</div>
                 </div>
               </div>
               <div class="where-box">
                 <div class="box-lbl">目前處理到哪裡</div>
-                <div class="box-txt">累計完成 129 張無商標案例圖、300 家歐美品牌名單（一至六波）、9 批共 86 封個人化開發信、6 份垂直產業 Lookbook PDF；第 1 批 10 家開發信已由 GPT-A 開始寄送；總部剛定出第六波同名檔主版本並拍板兩大全新名單來源。</div>
+                <div class="box-txt">案例圖 129 張、歐美品牌 300 家；IG／Threads 登入實測中</div>
               </div>
               <div class="split-block">
                 <div class="sub-title">這 30 分鐘做了什麼</div>
@@ -619,20 +630,20 @@
               <div class="unit-top">
                 <div>
                   <h2 class="unit-name">事業四｜影片總管 ＆ 全體影片製作組</h2>
-                  <div class="unit-role">影片-總管-新3＋小龍實拍組＋各影片子組｜100% 純越文零中文路線</div>
+                  <div class="unit-role">影片-總管-新4＋小龍實拍組＋各影片子組｜100% 純越文零中文路線</div>
                 </div>
                 <div class="unit-meta">
-                  <span class="badge b-good">運作中（第七部純越文開跑）</span>
-                  <div class="credit-tag">6,560 點（manus-tasks.list_tasks 03:56 即時值；已開影片-總管-新4 h9Sa2JRbBxdJJQwbUCUoux 接棒中）</div>
+                  <span class="badge b-good">運作中（影片-總管-新4 主控）</span>
+                  <div class="credit-tag">影片-總管-新4 h9Sa2JRbBxdJJQwbUCUoux（standard；點數待回報，逾 3,000 即換窗）</div>
                 </div>
               </div>
               <div class="where-box">
                 <div class="box-lbl">目前處理到哪裡</div>
-                <div class="box-txt">影片全線徹底落實「100% 純越文零中文（含檔名）」鐵律：第五／六部 40 集劇本＋40 份 SRT＋40 個純越文檔名全部獲盯M助手核對過關，第七部《Phần 7 - Hoa Cuối Hẻm》已於 03:30 開跑；舊影片小卡（matdayhub）已暫停停費。</div>
+                <div class="box-txt">第三／四部 40 集清中文中；AI漫劇《翻本》EP01 v03 已拍板接受、EP02 起接續</div>
               </div>
               <div class="split-block">
                 <div class="sub-title">這 30 分鐘做了什麼</div>
-                <ol class="step-list"><li>盯M助手 03:25 複核通過第五部《Sổ Nợ Quán Phở》與第六部《Căn Nhà Số 18》全 40 集零中文，且 40 份 *_vi.srt 全數單調遞增結尾於 00:02:00,000。</li><li>總部於 03:29 將第五／六部 40 個劇本檔名原地全數更名為純越文 EP01_KichBanLoiThoai.md～EP20_KichBanLoiThoai.md（盯M助手 03:37 已核對完成）。</li><li>03:30 影片總管-新3 正式啟動第七部《Phần 7 - Hoa Cuối Hẻm》全越文零中文企劃與劇本流水線。</li><li>03:39 暫停舊影片小卡（matdayhub）之 2 條觸發器，終止舊收發總機輪詢燒點。</li></ol>
+                <ol class="step-list"><li>盯M助手 03:25 複核通過第五部《Sổ Nợ Quán Phở》與第六部《Căn Nhà Số 18》全 40 集零中文，且 40 份 *_vi.srt 全數單調遞增結尾於 00:02:00,000。</li><li>總部於 03:29 將第五／六部 40 個劇本檔名原地全數更名為純越文 EP01_KichBanLoiThoai.md～EP20_KichBanLoiThoai.md（盯M助手 03:37 已核對完成）。</li><li>03:30 影片總管-新4 正式啟動第七部《Phần 7 - Hoa Cuối Hẻm》全越文零中文企劃與劇本流水線。</li><li>03:39 暫停舊影片小卡（matdayhub）之 2 條觸發器，終止舊收發總機輪詢燒點。</li></ol>
               </div>
               <div class="split-block next-bg">
                 <div class="sub-title">下 30 分鐘要做什麼</div>
@@ -649,7 +660,7 @@
                   <div class="sub-desc">負責《翻本》成片剪輯、配音與全集團監工直連；前期《翻本》已送過 GPT-B 聽審，待新成片回傳接審。</div>
                 </div><div class="sub-row">
                   <div class="sub-head">
-                    <strong>影片總管-新3（純越文編劇／SRT 流水線）</strong>
+                    <strong>影片總管-新4（純越文編劇／SRT 流水線）</strong>
                     <span class="badge b-good">運作中</span>
                   </div>
                   <div class="sub-desc">已完成第四部 20 集、第五部 20 集（純越文＋純越文檔名＋SRT）、第六部 20 集（純越文＋純越文檔名＋SRT）；現正全力產出第七部《Phần 7 - Hoa Cuối Hẻm》。</div>
@@ -676,7 +687,7 @@
                     <strong>AI 短劇組（舊中樞子組）</strong>
                     <span class="badge b-neutral">暫停省點</span>
                   </div>
-                  <div class="sub-desc">工作已全面整併至「影片總管-新3」純越文連續流水線統一量產，避免重複耗點。</div>
+                  <div class="sub-desc">工作已全面整併至「影片總管-新4」純越文連續流水線統一量產，避免重複耗點。</div>
                 </div><div class="sub-row">
                   <div class="sub-head">
                     <strong>劇大神組（舊中樞子組）</strong>
@@ -736,8 +747,8 @@
             </section>
 
     <section class="card" id="queue">
-      <h2 class="sec-title">GPT-A 即時待辦完整佇列 <span class="sec-sub">插隊 1 件＋排隊 22 件</span></h2>
-      <ul class="q-list"><li><span class="badge b-warn">優先插隊 #1</span> 000_creds_login_check</li><li><span class="badge b-neutral">排隊 #01</span> Dreamstime 第 12 批 10 張圖庫送審</li><li><span class="badge b-neutral">排隊 #02</span> Dreamstime 第 39 批高精選圖庫送審</li><li><span class="badge b-neutral">排隊 #03</span> Gumroad 上架 Q3 自由接案現金流與稅務表</li><li><span class="badge b-neutral">排隊 #04</span> Gumroad 上架 Q1–Q3 Mega 三合一特惠包（US$14.90）</li><li><span class="badge b-neutral">排隊 #05</span> Gumroad 上架 Q4 電商貨到付款對帳表</li><li><span class="badge b-neutral">排隊 #06</span> Gumroad 上架 W1 Airbnb 短租利潤表（US$9.90）</li><li><span class="badge b-neutral">排隊 #07</span> Gumroad 上架 W2 個人理財債務退休表（US$9.90）</li><li><span class="badge b-neutral">排隊 #08</span> Gumroad 上架 W3 咖啡餐飲菜單毛利表（US$9.90）</li><li><span class="badge b-neutral">排隊 #09</span> Gumroad 上架 W 系列三合一組合包（US$19.90）</li><li><span class="badge b-neutral">排隊 #10</span> Gumroad 上架 C1 代理商 CRM 管理表（US$12.90）</li><li><span class="badge b-neutral">排隊 #11</span> Gumroad 上架 C2 創作者營收中樞（US$12.90）</li><li><span class="badge b-neutral">排隊 #12</span> Gumroad 上架 C3 進銷存供應商毛利表（US$12.90）</li><li><span class="badge b-neutral">排隊 #13</span> Gumroad 上架 C 系列旗艦三合一包（US$24.90）</li><li><span class="badge b-neutral">排隊 #14</span> Gumroad 上架 D1 出租房產 ROI 分析表（US$14.90）</li><li><span class="badge b-neutral">排隊 #15</span> Gumroad 上架 D2 SaaS MRR 財務模型（US$14.90）</li><li><span class="badge b-neutral">排隊 #16</span> Gumroad 上架 G 系列三合一組合包（US$29.90）</li><li><span class="badge b-neutral">排隊 #17</span> 跨境商拍第 2 批 10 家歐美品牌開發信寄送</li><li><span class="badge b-neutral">排隊 #18</span> Facebook 圖庫第 17 批引流貼文發布</li><li><span class="badge b-neutral">排隊 #19</span> Facebook 圖庫第 18–19 批引流貼文發布</li><li><span class="badge b-neutral">排隊 #20</span> 跨境商拍第 3 批 10 家歐美品牌開發信寄送</li><li><span class="badge b-neutral">排隊 #21</span> 跨境商拍第 4 批 10 家歐美品牌開發信寄送</li><li><span class="badge b-neutral">排隊 #22</span> 跨境商拍第 5 批 10 家歐美品牌開發信寄送</li></ul>
+      <h2 class="sec-title">GPT-A 即時待辦完整佇列 <span class="sec-sub">插隊 0 件＋排隊 22 件</span></h2>
+      <ul class="q-list"><li><span class="badge b-neutral">排隊 #01</span> Dreamstime 第 12 批 10 張圖庫送審</li><li><span class="badge b-neutral">排隊 #02</span> Dreamstime 第 39 批高精選圖庫送審</li><li><span class="badge b-neutral">排隊 #03</span> Gumroad 上架 Q3 自由接案現金流與稅務表</li><li><span class="badge b-neutral">排隊 #04</span> Gumroad 上架 Q1–Q3 Mega 三合一特惠包（US$14.90）</li><li><span class="badge b-neutral">排隊 #05</span> Gumroad 上架 Q4 電商貨到付款對帳表</li><li><span class="badge b-neutral">排隊 #06</span> Gumroad 上架 W1 Airbnb 短租利潤表（US$9.90）</li><li><span class="badge b-neutral">排隊 #07</span> Gumroad 上架 W2 個人理財債務退休表（US$9.90）</li><li><span class="badge b-neutral">排隊 #08</span> Gumroad 上架 W3 咖啡餐飲菜單毛利表（US$9.90）</li><li><span class="badge b-neutral">排隊 #09</span> Gumroad 上架 W 系列三合一組合包（US$19.90）</li><li><span class="badge b-neutral">排隊 #10</span> Gumroad 上架 C1 代理商 CRM 管理表（US$12.90）</li><li><span class="badge b-neutral">排隊 #11</span> Gumroad 上架 C2 創作者營收中樞（US$12.90）</li><li><span class="badge b-neutral">排隊 #12</span> Gumroad 上架 C3 進銷存供應商毛利表（US$12.90）</li><li><span class="badge b-neutral">排隊 #13</span> Gumroad 上架 C 系列旗艦三合一包（US$24.90）</li><li><span class="badge b-neutral">排隊 #14</span> Gumroad 上架 D1 出租房產 ROI 分析表（US$14.90）</li><li><span class="badge b-neutral">排隊 #15</span> Gumroad 上架 D2 SaaS MRR 財務模型（US$14.90）</li><li><span class="badge b-neutral">排隊 #16</span> Gumroad 上架 G 系列三合一組合包（US$29.90）</li><li><span class="badge b-neutral">排隊 #17</span> 跨境商拍第 2 批 10 家歐美品牌開發信寄送</li><li><span class="badge b-neutral">排隊 #18</span> Facebook 圖庫第 17 批引流貼文發布</li><li><span class="badge b-neutral">排隊 #19</span> Facebook 圖庫第 18–19 批引流貼文發布</li><li><span class="badge b-neutral">排隊 #20</span> 跨境商拍第 3 批 10 家歐美品牌開發信寄送</li><li><span class="badge b-neutral">排隊 #21</span> 跨境商拍第 4 批 10 家歐美品牌開發信寄送</li><li><span class="badge b-neutral">排隊 #22</span> 跨境商拍第 5 批 10 家歐美品牌開發信寄送</li></ul>
     </section>
 
     <section class="card">
@@ -747,7 +758,7 @@
 
     <div class="footer">
       Alan 集團總部自動生成（免費 GitHub Pages・$0/月・零帳密外洩）<br>
-      上次自動建置時間：2026-12-21 04:23 VN
+      上次自動建置時間：2026-12-21 04:28 VN
     </div>
   </main>
 </body>
