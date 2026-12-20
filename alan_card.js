@@ -19,7 +19,7 @@ if (!f || !f.sections) {
   head();
   const lim = fam === "small" ? 5 : fam === "medium" ? 7 : f.sections.length;
   const wid = t => t.split("").reduce((a, ch) => a + (ch.charCodeAt(0) > 255 ? 2 : 1), 0);
-  const CW = fam === "small" ? 15 : fam === "medium" ? 30 : 22; // 左欄寬（半形單位）
+  const CW = fam === "small" ? 14 : fam === "medium" ? 28 : 20; // 左欄寬（半形單位）
   // 細項打包：每行最多 2 項（長項 1 項），單行總寬不超過 24 單位（字太多會自動縮小）
   const pack = (items, mx, thr) => { const rows = []; let cur = [], wsum = 0;
     const flat = [];
@@ -35,7 +35,7 @@ if (!f || !f.sections) {
     const items0 = Array.isArray(s.d) ? s.d : (s.d ? [String(s.d)] : []);
     const lw = wid(" " + name + " " + cval);
     const LWt = Math.max(15, Math.min(CW, lw + 1));
-    const thr = Math.max(10, Math.floor((fam === "small" ? 140 : fam === "medium" ? 300 : 300) / 4.4) - LWt - 1);
+    const thr = Math.max(10, Math.floor((fam === "small" ? 140 : fam === "medium" ? 300 : 300) / 5.1) - LWt - 1);
     const rows = pack(items0.filter(x => x), s.one ? 1 : 3, thr);
     const nRows = Math.max(1, rows.length);
     // 左欄佔位：補滿到 LWt 單位
@@ -44,19 +44,19 @@ if (!f || !f.sections) {
     for (let k = 0; k < nRows; k++) {
       const r = w.addStack(); r.layoutHorizontally(); r.spacing = 0;
       if (k === 0) {
-        const dot = r.addText("●"); dot.font = Font.systemFont(10); dot.textColor = col; dot.lineLimit = 1;
-        const n = r.addText(" " + name); n.font = Font.boldSystemFont(9.5); n.textColor = new Color(ACC[i % ACC.length]); n.lineLimit = 1; n.minimumScaleFactor = 0.7;
-        const c = r.addText(cval ? " " + cval : ""); c.font = Font.boldSystemFont(8.5); c.textColor = new Color("#facc15"); c.lineLimit = 1; c.minimumScaleFactor = 0.7;
-        const sp = r.addText(padTxt); sp.font = Font.systemFont(8.5); sp.lineLimit = 1; sp.minimumScaleFactor = 0.1;
+        const dot = r.addText("●"); dot.font = Font.systemFont(11); dot.textColor = col; dot.lineLimit = 1;
+        const n = r.addText(" " + name); n.font = Font.boldSystemFont(11); n.textColor = new Color(ACC[i % ACC.length]); n.lineLimit = 1; n.minimumScaleFactor = 0.7;
+        const c = r.addText(cval ? " " + cval : ""); c.font = Font.boldSystemFont(10); c.textColor = new Color("#facc15"); c.lineLimit = 1; c.minimumScaleFactor = 0.7;
+        const sp = r.addText(padTxt); sp.font = Font.systemFont(10); sp.lineLimit = 1; sp.minimumScaleFactor = 0.1;
       } else {
-        const sp = r.addText("●" + "　".repeat(Math.floor((LWt - 1) / 2))); sp.font = Font.systemFont(10); sp.lineLimit = 1; sp.minimumScaleFactor = 0.1; sp.textOpacity = 0;
+        const sp = r.addText("●" + "　".repeat(Math.floor((LWt - 1) / 2))); sp.font = Font.systemFont(11); sp.lineLimit = 1; sp.minimumScaleFactor = 0.1; sp.textOpacity = 0;
       }
-      const d = r.addText("　" + (rows[k] ? rows[k].join("　") : "")); d.font = Font.systemFont(8.5); d.textColor = new Color("#e2e8f0"); d.lineLimit = 1; d.minimumScaleFactor = 0.75;
+      const d = r.addText("　" + (rows[k] ? rows[k].join("　") : "")); d.font = Font.systemFont(10); d.textColor = new Color("#e2e8f0"); d.lineLimit = 1; d.minimumScaleFactor = 0.72;
     }
   });
   w.addSpacer();
   const a = w.addText("紅=卡點 橙=今天處理 綠=正常｜更新 " + f.updated);
-  a.font = Font.systemFont(7.5); a.textColor = new Color("#94a3b8");
+  a.font = Font.systemFont(8.5); a.textColor = new Color("#94a3b8");
   w.refreshAfterDate = new Date(Date.now() + 5 * 60 * 1000);
 }
 if (config.runsInWidget) Script.setWidget(w);
