@@ -8,7 +8,7 @@ try { if (fm.fileExists(cp)) f = JSON.parse(fm.readString(cp)); } catch (e) {}
 try { const r = new Request(FEED); r.timeoutInterval = 10; f = await r.loadJSON(); fm.writeString(cp, JSON.stringify(f)); } catch (e) {}
 const fam = config.widgetFamily || "large";
 const w = new ListWidget();
-w.url = WEB; w.backgroundColor = new Color("#0f172a"); w.setPadding(6, 10, 4, 10);
+w.url = WEB; w.backgroundColor = new Color("#0f172a"); w.setPadding(4, 9, 3, 9);
 const ACC = ["#f59e0b", "#22c55e", "#60a5fa", "#a78bfa", "#f472b6", "#38bdf8", "#fb7185"];
 
 function head() {}
@@ -24,7 +24,7 @@ if (!f || !f.sections) {
     dot.textColor = new Color(s.s === "r" ? "#ef4444" : (s.s === "y" ? "#f59e0b" : "#22c55e"));
     const n = r.addText(" " + s.t); n.font = Font.boldSystemFont(9.5); n.textColor = new Color(ACC[i % ACC.length]); n.lineLimit = 1;
     const c = r.addText(" " + (s.c || "")); c.font = Font.boldSystemFont(8.5); c.textColor = new Color("#facc15"); c.lineLimit = 1;
-    const d = r.addText("  " + (s.d || []).join("｜")); d.font = Font.systemFont(8.5); d.textColor = new Color("#e2e8f0"); d.lineLimit = 1; d.minimumScaleFactor = 0.6;
+    const d = r.addText("  " + (s.d || []).join("｜")); d.font = Font.systemFont(8.5); d.textColor = new Color("#e2e8f0"); d.lineLimit = 0; d.minimumScaleFactor = 0.8;
     w.addSpacer(1);
   });
   w.addSpacer();
