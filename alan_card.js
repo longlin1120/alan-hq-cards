@@ -10,13 +10,13 @@ const w = new ListWidget();
 const SYNC = "scriptable:///run/" + encodeURIComponent(Script.name()) + "?sync=" + Date.now();
 w.url = SYNC; w.backgroundColor = new Color("#0f172a"); w.setPadding(3, 9, 3, 9);
 const ACC = ["#f59e0b", "#22c55e", "#60a5fa", "#a78bfa", "#f472b6", "#38bdf8", "#fb7185"];
-// 卡片尺寸：0＝自動偵測手機；也可直接填數字，例：364（Pro Max 大卡）或 329（Pro 大卡）
+// 卡片尺寸：0＝自動（iPhone 12/13/14/15 標準款與 Pro Max＝364×382；mini/SE＝329×345），也可直接填 364 或 329
 const CARD_W = 0;
 const upd = f && f.updated ? String(f.updated).replace(/^\d+\/\d+\s*/, "") : "--:--";
 
 // 依手機實際螢幕估算大卡可用寬高（iPhone Pro 約 343x355、Pro Max 約 364x382）
 const scr = Device.screenSize();
-const CWD = fam === "small" ? 140 : fam === "medium" ? (scr.width >= 400 ? 364 : 338) : (CARD_W > 0 ? CARD_W : (scr.width >= 400 ? 364 : 329));
+const CWD = fam === "small" ? 140 : fam === "medium" ? (scr.width >= 385 ? 364 : 338) : (CARD_W > 0 ? CARD_W : (scr.width >= 385 ? 364 : 329));
 const CHT = fam === "large" ? Math.round(CWD * (CWD >= 360 ? 1.0495 : 1.0486)) - 22 : 0;
 
 if (!f || !f.sections) {
