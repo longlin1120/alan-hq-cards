@@ -10,12 +10,14 @@ const w = new ListWidget();
 const SYNC = "scriptable:///run/" + encodeURIComponent(Script.name()) + "?sync=" + Date.now();
 w.url = SYNC; w.backgroundColor = new Color("#0f172a"); w.setPadding(3, 9, 3, 9);
 const ACC = ["#f59e0b", "#22c55e", "#60a5fa", "#a78bfa", "#f472b6", "#38bdf8", "#fb7185"];
+// 卡片尺寸：0＝自動偵測手機；也可直接填數字，例：364（Pro Max 大卡）或 329（Pro 大卡）
+const CARD_W = 0;
 const upd = f && f.updated ? String(f.updated).replace(/^\d+\/\d+\s*/, "") : "--:--";
 
 // 依手機實際螢幕估算大卡可用寬高（iPhone Pro 約 343x355、Pro Max 約 364x382）
 const scr = Device.screenSize();
-const CWD = fam === "small" ? 140 : fam === "medium" ? 320 : (scr.width >= 400 ? 364 : 329);
-const CHT = fam === "large" ? (CWD >= 364 ? 382 : 345) - 22 : 0;
+const CWD = fam === "small" ? 140 : fam === "medium" ? (scr.width >= 400 ? 364 : 338) : (CARD_W > 0 ? CARD_W : (scr.width >= 400 ? 364 : 329));
+const CHT = fam === "large" ? Math.round(CWD * (CWD >= 360 ? 1.0495 : 1.0486)) - 22 : 0;
 
 if (!f || !f.sections) {
   const e = w.addText("暫時抓不到資料，點一下立即同步"); e.textColor = Color.white(); e.font = Font.systemFont(12);
@@ -57,7 +59,7 @@ if (!f || !f.sections) {
     let guard = 0;
     while (FT > 9.4 && guard++ < 30) { if (24 + rowsN * (FT * 1.27 + 0.9) <= CHT * 1.0) break; FT = Math.round((FT - 0.2) * 10) / 10; rowsN = packAt(FT); }
   }
-  const rowH = fam === "large" ? Math.min(FT * 1.72, (CHT - 24) / Math.max(1, rowsN)) : 0;
+  const rowH = fam === "large" ? Math.min(FT * 1.72, (CHT - 16) / Math.max(1, rowsN)) : 0;
   const vp = fam === "large" ? Math.max(0, (rowH - FT * 1.30 - 0.9) / 2) : (fam === "medium" ? 0.8 : 0.2);
 
   // 標題列：左「● 集團總部」，右藍色「同步 HH:MM」按鈕
