@@ -16,8 +16,11 @@ const upd = f && f.updated ? String(f.updated).replace(/^\d+\/\d+\s*/, "") : "--
 
 // 依手機實際螢幕估算大卡可用寬高（iPhone Pro 約 343x355、Pro Max 約 364x382）
 const scr = Device.screenSize();
-const CWD = fam === "small" ? 140 : fam === "medium" ? (scr.width >= 385 ? 364 : 338) : (CARD_W > 0 ? CARD_W : (scr.width >= 385 ? 364 : 329));
-const CHT = fam === "large" ? Math.round(CWD * (CWD >= 360 ? 1.0495 : 1.0486)) - 22 : 0;
+// 自動依手機實際螢幕寬推算大卡尺寸：iPhone 12/13/14/15＝364×382；iPhone Duo 外屏 466pt、內屏 626pt；mini/SE＝329×345
+const sw = scr.width;
+const CWD = fam === "small" ? 140 : fam === "medium" ? (sw >= 385 ? sw - 26 : 338)
+  : (CARD_W > 0 ? CARD_W : (sw >= 600 ? 290 : (sw >= 440 ? 440 : (sw >= 385 ? sw - 26 : 329))));
+const CHT = fam === "large" ? (sw >= 600 ? 300 : (sw >= 440 ? 452 : Math.round(CWD * 1.0495))) - 22 : 0;
 
 if (!f || !f.sections) {
   const e = w.addText("暫時抓不到資料，點一下立即同步"); e.textColor = Color.white(); e.font = Font.systemFont(12);
