@@ -1,0 +1,4 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Alan集團小卡</title>
+<meta http-equiv="refresh" content="60"><style>body{background:#0f172a;color:#e2e8f0;font:14px -apple-system,sans-serif;margin:0;padding:10px}pre{white-space:pre-wrap;font:13px -apple-system,sans-serif}b{color:#facc15}</style></head>
+<body><h3 style="color:#fff">Alan集團小卡中樞</h3><div id=c>載入中…</div>
+<script>fetch('feed.json?v='+Date.now()).then(r=>r.json()).then(f=>{let h='<p><b>同步 '+f.updated+'</b>　成交 '+f.money+'</p>';f.sections.forEach(s=>{h+='<p><b style="color:'+(s.s=='r'?'#ef4444':s.s=='y'?'#f59e0b':'#22c55e')+'">● '+s.t+'</b> '+s.c+'<br>'+(s.d||[]).map(d=>'　'+d).join('<br>')+'</p>'});document.getElementById('c').innerHTML=h})</script></body></html>
